@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    /* Colors */
+    --primary-color:rgb(42,39,39);
+    --text-color:rgb(180,168,168);
+    --fill-color:#7b6a31;
+    --food-color:#a33333;
+
+    /* Spacing */
+    --space-padding:4px;
+    --space-sm:8px;
+    --space-md:9px;
+    --space-lg:20px;
+    --space-2xl:40px;
+    --space-3xl:48px;
+
+    /* Border */
+    --border-primary-color:#333333;
+    --border-radius:8px;
+}
+
+html,
+body,
+main{
+    width:100%;
+    height:100%;
+    background:var(--primary-color);
+    color:var(--text-color);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.btn{
+
+    padding:var(--space-sm) var(--space-md);
+    border:none;
+    background:#b4a6a6;
+    cursor:pointer;
+
+    width:60%;
+    height:35px;
+
+    border-radius:10px;
+
+    transition:.3s;
+    font-weight:600;
+    font-size:15px;
+}
+
+.btn:hover{
+
+    transform:scale(1.08);
+    color:rgb(202,97,97);
+
+}
+
+section{
+
+    padding:var(--space-2xl);
+
+    display:flex;
+    flex-direction:column;
+    gap:var(--space-lg);
+
+    height:100vh;
+}
+
+.infos{
+
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.info{
+
+    border:1px solid var(--border-primary-color);
+    border-radius:var(--border-radius);
+
+    padding:10px;
+}
+
+.board{
+
+    flex-grow:1;
+
+    display:grid;
+
+    border:1px solid var(--border-primary-color);
+
+    overflow:hidden;
+}
+
+.block{
+
+    width:30px;
+    height:30px;
+
+    border:1px solid var(--border-primary-color);
+}
+
+.fill{
+
+    background:var(--fill-color);
+}
+
+.food{
+
+    background:var(--food-color);
+}
+
+.modal{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#35353587;
+
+    backdrop-filter:blur(4px);
+}
+
+.start-game,
+.game-over{
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+.game-over{
+
+    display:none;
+}
+
+.btn-restart{
+
+    width:170px;
+}
